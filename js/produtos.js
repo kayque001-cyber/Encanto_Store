@@ -46,7 +46,18 @@ const DETALHES_CerejaCharm =[
   "Super leve e macio",
   "Design moderno e delicado",
   "Qualidade premium"
-]
+];
+
+/* ---------- Detalhes dos relógios ---------- */
+const DETALHES_DOLUCK_CRAVEJADO = ["Modelo caixa redonda", "Analógico", "Cravejado", "Feminino", "Pulseira de metal", "Lançamento", "Não é à prova d'água"];
+const DETALHES_PALLYJANE_QUADRADO = ["Modelo quadrado", "Analógico", "Todo de metal", "Fecho duplo", "Feminino", "Estiloso", "À prova d'água"];
+const DETALHES_PALLYJANE_MINI = ["Modelo quadrado pequeno", "Analógico", "Feminino", "Pulseira de metal", "À prova d'água"];
+const DETALHES_DOLUCK_OVAL = ["Modelo oval", "Pulseira de couro", "Ajustável", "Feminino", "Lançamento", "Não é à prova d'água"];
+const DETALHES_DOLUCK_ELASTICO = ["Pulseira elástica (modelo molinha)", "Ajustável", "Feminino", "Lançamento", "Não é à prova d'água"];
+const DETALHES_REMOSU = ["Design oval, super delicado e elegante", "Mostrador com números romanos", "Caixa em formato exclusivo, visual refinado", "Movimento quartzo, preciso e confiável", "Pulseira estilo bracelete, confortável"];
+const DETALHES_PALLYJANE_NAUTICO = ["Cravejado", "Feminino", "Lançamento", "À prova d'água"];
+const DETALHES_DIGITAL_VINTAGE = ["Visual vintage", "Digital", "Ajustável", "Unissex (masculino e feminino)", "Não é à prova d'água"];
+const DETALHES_CASIO_REDONDO = ["Ajustável", "Feminino", "Não é à prova d'água"];
 
 /* codigo: o número que aparece na foto (Farm 1, Farm 2...). O cliente pede por ele.
    img: caminho da foto (ex.: "img/fotos/chinelos/farm1.jpeg"). Deixe "" para usar o ícone.
@@ -92,4 +103,38 @@ const PRODUTOS = [
   { id: 37, codigo: "Cereja 1", nome: "Cereja Charm", preco: 70.00, categoria: "Cereja Charm", img: "img/fotos/chinelos/cereja1.jpeg", tamanhos: TAMANHOS_TAMANCO, detalhes: DETALHES_CerejaCharm },
   { id: 38, codigo: "Cereja 2", nome: "Cereja Charm", preco: 70.00, categoria: "Cereja Charm", img: "img/fotos/chinelos/cereja2.jpeg", tamanhos: TAMANHOS_TAMANCO, detalhes: DETALHES_CerejaCharm },
   { id: 39, codigo: "Cereja 3", nome: "Cereja Charm", preco: 70.00, categoria: "Cereja Charm", img: "img/fotos/chinelos/cereja3.jpeg", tamanhos: TAMANHOS_TAMANCO, detalhes: DETALHES_CerejaCharm },
+  { id: 40, codigo: "Rel 1", nome: "DOLUCK Cravejado", preco: 45.00, categoria: "Relógios", img: "img/relogios/DOLUCK1.jpeg", detalhes: DETALHES_DOLUCK_CRAVEJADO },
+  { id: 41, codigo: "Rel 2", nome: "DOLUCK Cravejado", preco: 45.00, categoria: "Relógios", img: "img/relogios/DOLUCK2.jpeg", detalhes: DETALHES_DOLUCK_CRAVEJADO },
+  { id: 42, codigo: "Rel 3", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval1.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 43, codigo: "Rel 4", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval2.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 44, codigo: "Rel 5", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval3.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 45, codigo: "Rel 6", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval4.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 46, codigo: "Rel 7", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval5.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 47, codigo: "Rel 8", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval6.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 48, codigo: "Rel 9", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval7.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 49, codigo: "Rel 10", nome: "DOLUCK Oval", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckoval8.jpeg", detalhes: DETALHES_DOLUCK_OVAL },
+  { id: 50, codigo: "Rel 11", nome: "DOLUCK Elástico", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckelastico1.jpeg", detalhes: DETALHES_DOLUCK_ELASTICO },
+  { id: 51, codigo: "Rel 12", nome: "DOLUCK Elástico", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckelastico2.jpeg", detalhes: DETALHES_DOLUCK_ELASTICO },
+  { id: 52, codigo: "Rel 13", nome: "DOLUCK Elástico", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckelastico3.jpeg", detalhes: DETALHES_DOLUCK_ELASTICO },
+  { id: 53, codigo: "Rel 14", nome: "DOLUCK Elástico", preco: 45.00, categoria: "Relógios", img: "img/relogios/doluckelastico4.jpeg", detalhes: DETALHES_DOLUCK_ELASTICO },
+  { id: 54, codigo: "Rel 15", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado1.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 55, codigo: "Rel 16", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado2.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 56, codigo: "Rel 17", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado3.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 57, codigo: "Rel 18", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado4.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 58, codigo: "Rel 19", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado5.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 59, codigo: "Rel 20", nome: "PALLYJANE Feminino Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadrado6.jpeg", detalhes: DETALHES_PALLYJANE_QUADRADO },
+  { id: 60, codigo: "Rel 21", nome: "PALLYJANE Mini Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadradomini1.jpeg", detalhes: DETALHES_PALLYJANE_MINI },
+  { id: 61, codigo: "Rel 22", nome: "PALLYJANE Mini Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadradomini2.jpeg", detalhes: DETALHES_PALLYJANE_MINI },
+  { id: 62, codigo: "Rel 23", nome: "PALLYJANE Mini Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadradomini3.jpeg", detalhes: DETALHES_PALLYJANE_MINI },
+  { id: 63, codigo: "Rel 24", nome: "PALLYJANE Mini Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadradomini4.jpeg", detalhes: DETALHES_PALLYJANE_MINI },
+  { id: 64, codigo: "Rel 25", nome: "PALLYJANE Mini Quadrado", preco: 50.00, categoria: "Relógios", img: "img/relogios/janequadradomini5.jpeg", detalhes: DETALHES_PALLYJANE_MINI },
+  { id: 65, codigo: "Rel 26", nome: "PALLYJANE Cravejado Náutico", preco: 50.00, categoria: "Relógios", img: "img/relogios/janenautico1.jpeg", detalhes: DETALHES_PALLYJANE_NAUTICO },
+  { id: 66, codigo: "Rel 27", nome: "PALLYJANE Cravejado Náutico", preco: 50.00, categoria: "Relógios", img: "img/relogios/janenautico2.jpeg", detalhes: DETALHES_PALLYJANE_NAUTICO },
+  { id: 67, codigo: "Rel 28", nome: "PALLYJANE Cravejado Náutico", preco: 50.00, categoria: "Relógios", img: "img/relogios/janenautico3.jpeg", detalhes: DETALHES_PALLYJANE_NAUTICO },
+  { id: 68, codigo: "Rel 29", nome: "Casio Digital Vintage", preco: 45.00, categoria: "Relógios", img: "img/relogios/casiofeminino1.jpeg", detalhes: DETALHES_DIGITAL_VINTAGE },
+  { id: 69, codigo: "Rel 30", nome: "Casio Digital Vintage", preco: 45.00, categoria: "Relógios", img: "img/relogios/casiofeminino2.jpeg", detalhes: DETALHES_DIGITAL_VINTAGE },
+  { id: 70, codigo: "Rel 31", nome: "Casio Redondo", preco: 70.00, categoria: "Relógios", img: "img/relogios/casioredondo1.jpeg", detalhes: DETALHES_CASIO_REDONDO },
+  { id: 71, codigo: "Rel 32", nome: "Casio Redondo", preco: 70.00, categoria: "Relógios", img: "img/relogios/casioredondo2.jpeg", detalhes: DETALHES_CASIO_REDONDO },
+  { id: 72, codigo: "Rel 33", nome: "Casio Redondo", preco: 70.00, categoria: "Relógios", img: "img/relogios/casioredondo3.jpeg", detalhes: DETALHES_CASIO_REDONDO },
+  { id: 73, codigo: "Rel 34", nome: "Casio Redondo", preco: 70.00, categoria: "Relógios", img: "img/relogios/casioredondo4.jpeg", detalhes: DETALHES_CASIO_REDONDO },
 ];
