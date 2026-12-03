@@ -5,7 +5,7 @@
    ===================================================================== */
 
 
-/* ===== 1. CONFIGURAÇÃO DA LOJA ===== */
+/* ===== . CONFIGURAÇÃO DA LOJA ===== */
 const CONFIG = {
   loja: "Encanto Store",                          // nome na navbar
   titulo: "Encanto Store – Peças que Encantam",     // título da aba do navegador
