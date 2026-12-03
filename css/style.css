@@ -98,3 +98,46 @@ main{max-width:1100px;margin:0 auto;padding:12px 20px 60px}
 
 @media (max-width:420px){.carrinho-txt{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.item,.item:hover,.add:active{transform:none;transition:none}}
+
+/* ---------- Busca e sub-abas ---------- */
+.busca{margin:0 0 14px}
+.busca input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;color:var(--ink)}
+.busca input:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.sub-tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px}
+.sub-tabs:empty{display:none}
+.sub{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 14px;font-size:.88rem;white-space:nowrap}
+.sub[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---------- Card: foto clicável e esgotado ---------- */
+button.thumb{width:100%;border:0;padding:0;cursor:zoom-in;color:inherit}
+.item.fora .thumb img{filter:grayscale(1);opacity:.55}
+.esgotado{position:absolute;right:12px;bottom:12px;background:#C8372D;color:#fff;font-size:.8rem;font-weight:600;padding:3px 12px;border-radius:999px}
+.add:disabled{background:var(--line);color:var(--muted);cursor:not-allowed}
+.tam:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+
+/* ---------- Foto ampliada ---------- */
+.zoom{position:fixed;inset:0;z-index:40;background:rgba(20,10,15,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 16px 16px}
+.zoom[hidden]{display:none}
+.zoom img{max-width:100%;max-height:78vh;border-radius:12px;object-fit:contain}
+.zoom p{color:#fff;margin:12px 0 0;text-align:center}
+.zoom button{position:absolute;border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:50%;width:44px;height:44px;font-size:1.8rem;line-height:1}
+.zoom-x{top:12px;right:12px}
+.zoom-n{top:50%;transform:translateY(-50%)}
+.zoom-e{left:8px}
+.zoom-d{right:8px}
+
+/* ---------- Dados do pedido e confirmação ---------- */
+.rodape{max-height:62vh;overflow:auto}
+.campos{display:grid;gap:10px;margin-bottom:12px}
+.campos label,.campos legend{font-size:.85rem;color:var(--muted)}
+.campos input[type="text"],.campos select{display:block;width:100%;margin-top:3px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;color:var(--ink);background:#fff}
+.campos label[hidden]{display:none}
+.entrega{border:0;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}
+.entrega legend{width:100%;padding:0;margin-bottom:2px}
+.entrega label{color:var(--ink);font-size:.95rem}
+.erro-campo{border-color:#C8372D !important;outline:2px solid #C8372D}
+#confirma h3{margin:0 0 6px;font-family:var(--serif);font-style:italic;font-size:1.5rem}
+#confirma p{margin:0 0 14px;color:var(--muted)}
+#confirma[hidden],#pedido[hidden]{display:none}
+a.enviar{display:block;text-align:center;text-decoration:none}
+.jaenviei{margin-top:10px;background:var(--ink)}

@@ -4,6 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encanto Store – Peças que Encantam</title>
+<meta name="description" content="Peças lindas que fazem a diferença no seu dia. Chinelos, tamancos, relógios e mais. Monte seu pedido e envie pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Encanto Store">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Encanto Store – Peças que Encantam">
+<meta property="og:description" content="Peças lindas que fazem a diferença no seu dia. Escolha e peça pelo WhatsApp.">
+<meta property="og:url" content="https://kayque001-cyber.github.io/Encanto_Store/">
+<meta property="og:image" content="https://kayque001-cyber.github.io/Encanto_Store/img/capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Encanto Store – peças lindas que fazem a diferença no seu dia">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBF4F2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,6 +42,8 @@
 
 <main>
   <p class="intro"><strong id="frase">Peças lindas que fazem a diferença no seu dia.</strong><br>Escolha os produtos, monte seu pedido e envie direto no WhatsApp.</p>
+  <div class="busca"><input id="busca" type="search" placeholder="Buscar por código ou nome (ex.: Farm 12)" aria-label="Buscar produto"></div>
+  <div class="sub-tabs" id="subtabs"></div>
   <div class="grid" id="grid"></div>
 </main>
 
@@ -39,11 +55,38 @@
   </div>
   <ul class="lista" id="lista"></ul>
   <div class="rodape">
-    <div class="total"><span>Total</span><span id="total"></span></div>
-    <button class="enviar" id="enviar" type="button">Enviar pedido no WhatsApp</button>
-    <button class="limpar" id="limpar" type="button">Esvaziar pedido</button>
+    <div id="pedido">
+      <div class="campos">
+        <label>Seu nome <input id="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+        <fieldset class="entrega">
+          <legend>Como prefere receber?</legend>
+          <label><input type="radio" name="entrega" value="Entrega" checked> Entrega</label>
+          <label><input type="radio" name="entrega" value="Retirada"> Retirada</label>
+        </fieldset>
+        <label id="lblEnd">Endereço <input id="endereco" type="text" autocomplete="street-address" placeholder="Rua, número e bairro"></label>
+        <label>Pagamento <select id="pagamento"></select></label>
+      </div>
+      <div class="total"><span>Total</span><span id="total"></span></div>
+      <button class="enviar" id="enviar" type="button">Enviar pedido no WhatsApp</button>
+      <button class="limpar" id="limpar" type="button">Esvaziar pedido</button>
+    </div>
+    <div id="confirma" hidden>
+      <h3>Pedido pronto!</h3>
+      <p>Toque em <b>Abrir WhatsApp</b> e envie a mensagem. Só depois de enviar, toque em <b>Já enviei</b> para limpar o pedido.</p>
+      <a class="enviar" id="abrirZap" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      <button class="enviar jaenviei" id="jaEnviei" type="button">Já enviei, limpar pedido</button>
+      <button class="limpar" id="voltar" type="button">Voltar e editar o pedido</button>
+    </div>
   </div>
 </aside>
+
+<div class="zoom" id="zoom" hidden>
+  <button class="zoom-x" id="zoomX" type="button" aria-label="Fechar">×</button>
+  <button class="zoom-n zoom-e" type="button" data-z="-1" aria-label="Anterior">‹</button>
+  <img id="zoomImg" alt="">
+  <button class="zoom-n zoom-d" type="button" data-z="1" aria-label="Próxima">›</button>
+  <p id="zoomCap"></p>
+</div>
 
 <script src="js/produtos.js"></script>
 <script src="js/script.js"></script>
